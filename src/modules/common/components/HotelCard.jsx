@@ -1,0 +1,37 @@
+import { Card, Badge, Button } from "react-bootstrap";
+export default function HotelCard({
+  name = "Grand Marina Resort & Spa",
+  location = "Cancún, México",
+  price = "$189",
+  image,
+}) {
+  return (
+    <Card className="sh-tile">
+      <div className="position-relative">
+        {image ? (
+          <Card.Img variant="top" className="sh-image" src={image} />
+        ) : (
+          <div className="sh-placeholder">StayHub</div>
+        )}
+        <Badge
+          bg="light"
+          text="dark"
+          className="position-absolute top-0 end-0 m-3"
+        >
+          ★ 4.9
+        </Badge>
+      </div>
+      <Card.Body>
+        <h6 className="fw-bold">{name}</h6>
+        <p className="text-muted small mb-2">⌖ {location}</p>
+        <div className="d-flex justify-content-between align-items-center">
+          <div>
+            <strong className="sh-price">{price}</strong>
+            <small className="text-muted"> / noche</small>
+          </div>
+          <Button size="sm">Ver hotel</Button>
+        </div>
+      </Card.Body>
+    </Card>
+  );
+}

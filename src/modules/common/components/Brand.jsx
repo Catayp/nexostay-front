@@ -1,0 +1,1 @@
+export default function Brand(){return <span className='sh-brand'><span className='sh-brand-icon'>♧</span><span>StayHub</span></span>}

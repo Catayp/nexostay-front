@@ -1,0 +1,2 @@
+/* Personalizaciones exclusivas del módulo auth. */
+.sh-app .sh-auth-accent { color: var(--sh-teal); }
