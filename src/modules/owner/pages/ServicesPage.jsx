@@ -1,7 +1,2 @@
-import ModulePage from "../../common/components/ModulePage"
-
-const ServicesPage = () => (
-  <ModulePage module="Propietario" title="Servicios" />
-)
-
-export default ServicesPage
+import '../styles/ServicesPage.css';
+import {Button} from 'react-bootstrap';import OwnerLayout from '../layouts/OwnerLayout';import PageHeader from '../../common/components/PageHeader';import DataTable from '../../common/components/DataTable';const rows=[["Desayuno buffet", "Desayuno para dos", "$25", "Todos los días", "Activo"], ["Traslado aeropuerto", "Transporte privado", "$45", "Bajo solicitud", "Activo"], ["Spa premium", "Masaje de 60 minutos", "$80", "Todos los días", "Activo"]];export default function ServicesPage(){return <OwnerLayout><PageHeader title='Servicios Adicionales' subtitle='Gestiona los servicios que ofrece tu alojamiento.' action={<Button>+ Agregar nuevo</Button>}/><DataTable title='Servicios registrados' columns={["Servicio", "Descripción", "Precio", "Disponibilidad", "Estado"]} rows={rows}/></OwnerLayout>}

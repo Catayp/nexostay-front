@@ -1,7 +1,2 @@
-import ModulePage from "../../common/components/ModulePage"
-
-const HotelsPage = () => (
-  <ModulePage module="Propietario" title="Mis hoteles" />
-)
-
-export default HotelsPage
+import '../styles/HotelsPage.css';
+import {Button} from 'react-bootstrap';import OwnerLayout from '../layouts/OwnerLayout';import PageHeader from '../../common/components/PageHeader';import DataTable from '../../common/components/DataTable';import {managedHotels} from '../../common/data/mockData';export default function HotelsPage(){return <OwnerLayout><PageHeader title='Mis Hoteles' subtitle='Administra tus alojamientos registrados.' action={<Button>+ Agregar nuevo</Button>}/><DataTable title='Gestión de Hoteles' columns={["Hotel", "Ubicación", "Habitaciones", "Calificación", "Estado"]} rows={managedHotels}/></OwnerLayout>}

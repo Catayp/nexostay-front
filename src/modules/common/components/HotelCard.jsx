@@ -4,12 +4,18 @@ export default function HotelCard({
   location = "Cancún, México",
   price = "$189",
   image,
+  showAction = true,
 }) {
   return (
     <Card className="sh-tile">
       <div className="position-relative">
         {image ? (
-          <Card.Img variant="top" className="sh-image" src={image} />
+          <Card.Img
+            variant="top"
+            className="sh-image"
+            src={image}
+            alt={name}
+          />
         ) : (
           <div className="sh-placeholder">StayHub</div>
         )}
@@ -29,7 +35,11 @@ export default function HotelCard({
             <strong className="sh-price">{price}</strong>
             <small className="text-muted"> / noche</small>
           </div>
-          <Button size="sm">Ver hotel</Button>
+          {showAction && (
+            <Button className="sh-card-action" size="sm">
+              Ver hotel
+            </Button>
+          )}
         </div>
       </Card.Body>
     </Card>

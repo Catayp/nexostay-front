@@ -1,7 +1,2 @@
-import ModulePage from "../../common/components/ModulePage"
-
-const RoomsPage = () => (
-  <ModulePage module="Propietario" title="Habitaciones" />
-)
-
-export default RoomsPage
+import '../styles/RoomsPage.css';
+import {Button} from 'react-bootstrap';import OwnerLayout from '../layouts/OwnerLayout';import PageHeader from '../../common/components/PageHeader';import DataTable from '../../common/components/DataTable';const rows=[["Deluxe Ocean View", "Grand Marina Resort", "2 adultos", "$189", "Disponible"], ["Suite Imperial", "Grand Marina Resort", "4 adultos", "$320", "Disponible"], ["Habitación Estándar", "Alpine Vista Lodge", "2 adultos", "$140", "Pendiente"]];export default function RoomsPage(){return <OwnerLayout><PageHeader title='Habitaciones' subtitle='Gestiona las habitaciones y sus tarifas.' action={<Button>+ Agregar nuevo</Button>}/><DataTable title='Listado de Habitaciones' columns={["Habitación", "Hotel", "Capacidad", "Precio", "Estado"]} rows={rows}/></OwnerLayout>}

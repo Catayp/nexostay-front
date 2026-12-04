@@ -1,7 +1,2 @@
-import ModulePage from "../../common/components/ModulePage"
-
-const FinancesPage = () => (
-  <ModulePage module="Propietario" title="Finanzas" />
-)
-
-export default FinancesPage
+import '../styles/FinancesPage.css';
+import {Row,Col} from 'react-bootstrap';import OwnerLayout from '../layouts/OwnerLayout';import PageHeader from '../../common/components/PageHeader';import MetricCard from '../../common/components/MetricCard';import BarChart from '../../common/components/BarChart';import DataTable from '../../common/components/DataTable';import {bookings} from '../../common/data/mockData';export default function FinancesPage(){return <OwnerLayout><PageHeader title='Finanzas y Facturación' subtitle='Consulta tus ingresos, transacciones y pagos.'/><Row className='g-3 mb-4'>{[['Ingresos del mes','$34,890'],['Pagos recibidos','$32,450'],['Pagos pendientes','$1,289'],['Comisiones','$4,890']].map(([label,value])=><Col md={3} key={label}><MetricCard label={label} value={value}/></Col>)}</Row><div className='mb-4'><BarChart title='Evolución de ingresos'/></div><DataTable title='Registro de transacciones' columns={['Reserva','Huésped','Hotel','Check-in','Check-out','Monto','Estado']} rows={bookings}/></OwnerLayout>}

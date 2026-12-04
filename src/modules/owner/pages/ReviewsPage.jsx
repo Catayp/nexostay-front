@@ -1,7 +1,2 @@
-import ModulePage from "../../common/components/ModulePage"
-
-const ReviewsPage = () => (
-  <ModulePage module="Propietario" title="Reseñas" />
-)
-
-export default ReviewsPage
+import '../styles/ReviewsPage.css';
+import {Row,Col,Card} from 'react-bootstrap';import OwnerLayout from '../layouts/OwnerLayout';import PageHeader from '../../common/components/PageHeader';export default function ReviewsPage(){return <OwnerLayout><PageHeader title='Reseñas de Huéspedes' subtitle='Conoce las opiniones y calificaciones de tus alojamientos.'/><Row className='g-4'><Col md={4}><Card className='p-4 text-center'><h2 className='display-3 text-primary'>4.85</h2><div className='text-warning fs-3'>★★★★★</div><p className='text-muted'>Calificación promedio</p></Card></Col><Col md={8}><Card className='p-4'><h5>Distribución de calificaciones</h5>{[5,4,3,2,1].map((n,i)=><div className='d-flex gap-3 align-items-center my-2' key={n}>{n} ★ <div className='progress flex-grow-1'><div className='progress-bar bg-warning' style={{width:[85,60,25,10,4][i]+'%'}}/></div></div>)}</Card></Col></Row><h5 className='mt-4'>Opiniones recientes</h5>{['Excelente ubicación y atención del personal.','Habitaciones cómodas y limpias.','Muy buena experiencia, volvería a reservar.'].map((x,i)=><Card className='p-4 my-3' key={i}><strong>{['Juan Pérez','María López','Carlos Ruiz'][i]}</strong><span className='text-warning'>★★★★★</span><p className='mb-0'>{x}</p></Card>)}</OwnerLayout>}

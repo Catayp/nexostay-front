@@ -9,10 +9,22 @@
   --font-heading: "Outfit", sans-serif;
   --font-body: "DM Sans", sans-serif;
 }
-.sh-app {
-  font-family: "DM Sans", sans-serif;
+* {
+  box-sizing: border-box;
+}
+body {
+  min-width: 320px;
+  margin: 0;
   background: var(--sh-bg);
-  color: #bcc1ca;
+}
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+.sh-app {
+  font-family: var(--font-body);
+  background: var(--sh-bg);
+  color: #111827;
   min-height: 100vh;
 }
 .sh-app h1,
@@ -49,7 +61,10 @@
 .sh-header {
   background: #030712;
   color: #fff;
-  min-height: 72px;
+  min-height: 56px;
+}
+.sh-header > .container {
+  max-width: 1180px;
 }
 .sh-header a {
   color: #fff;
@@ -60,20 +75,20 @@
   align-items: center;
   gap: 9px;
   color: #fff;
-  font-size: 23px;
+  font-size: 18px;
 }
 .sh-brand-icon {
   display: grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
+  width: 32px;
+  height: 32px;
   border-radius: 10px;
   background: var(--sh-teal);
   font-size: 21px;
 }
 .sh-header .nav-link {
   color: #fff !important;
-  font-size: 14px;
+  font-size: 13px;
 }
 .sh-header .nav-link.active {
   color: #2dd4bf !important;
@@ -97,7 +112,7 @@
   flex: 1;
 }
 .sh-hero {
-  min-height: 460px;
+  min-height: 370px;
   background: #132f3b center/cover;
   position: relative;
   display: grid;
@@ -117,15 +132,20 @@
   width: min(1050px, 95%);
 }
 .sh-hero h1 {
-  font-size: clamp(35px, 5vw, 58px);
+  font-size: clamp(34px, 4.5vw, 54px);
   font-weight: 800;
   line-height: 1.1;
+  margin: 0;
+}
+.sh-hero-inner > p {
+  margin: 16px 0 28px !important;
+  font-size: 16px;
 }
 .sh-search {
   background: #fff;
   color: #111827;
-  border-radius: 14px;
-  padding: 15px;
+  border-radius: 12px;
+  padding: 12px;
   box-shadow: 0 8px 25px #0003;
   text-align: left;
 }
@@ -135,11 +155,85 @@
   color: #6b7280;
   text-transform: uppercase;
 }
+.sh-search .form-control {
+  min-width: 0;
+  padding: 8px;
+  font-size: 12px;
+}
+.sh-search .btn {
+  white-space: nowrap;
+}
 .sh-section {
-  padding: 62px 0;
+  padding: 42px 0;
+}
+.sh-section .container {
+  max-width: 1180px;
+}
+.sh-section h2 {
+  margin: 0 0 5px;
+  color: #111827;
+  font-size: 24px;
+}
+.sh-section p {
+  margin: 0;
 }
 .sh-section-title {
-  margin-bottom: 26px;
+  margin-bottom: 20px;
+}
+.sh-home-hotels .sh-tile {
+  border-radius: 10px;
+}
+.sh-home-hotels .sh-image {
+  height: 145px;
+}
+.sh-home-hotels .card-body {
+  padding: 12px;
+}
+.sh-home-hotels .card-body h6 {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+.sh-home-hotels .sh-price {
+  font-size: 16px;
+}
+.sh-home-hotels .badge {
+  margin: 8px !important;
+  padding: 5px 7px;
+  font-size: 10px;
+}
+.sh-home-hotels .sh-card-action {
+  display: none;
+}
+.sh-destination-card {
+  position: relative;
+  min-height: 250px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+  border-radius: 10px;
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+.sh-destination-card::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 30%, #030712c9);
+  content: "";
+}
+.sh-destination-card > div {
+  position: relative;
+}
+.sh-destination-card h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+}
+.sh-destination-card p {
+  margin-top: 3px;
+  color: #fff;
+  font-size: 12px;
 }
 .sh-image {
   width: 100%;
@@ -365,9 +459,45 @@
     font-size: 23px;
   }
   .sh-hero {
-    min-height: 510px;
+    min-height: 370px;
+    padding: 36px 0;
   }
   .sh-section {
-    padding: 35px 0;
+    padding: 32px 0;
+  }
+  .sh-section .container {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+  .sh-home-hotels .sh-image {
+    height: 100px;
+  }
+  .sh-home-hotels .card-body {
+    padding: 8px;
+  }
+  .sh-home-hotels .card-body h6 {
+    font-size: 11px;
+  }
+  .sh-home-hotels .card-body .small {
+    font-size: 9px !important;
+  }
+  .sh-home-hotels .sh-price {
+    font-size: 12px;
+  }
+  .sh-destination-card {
+    min-height: 190px;
+    padding: 10px;
+  }
+  .sh-destination-card h3 {
+    font-size: 15px;
+  }
+}
+@media (max-width: 420px) {
+  .sh-home-hotels .row,
+  .sh-home-destinations .row {
+    --bs-gutter-x: 0.6rem;
+  }
+  .sh-home-hotels .sh-image {
+    height: 80px;
   }
 }

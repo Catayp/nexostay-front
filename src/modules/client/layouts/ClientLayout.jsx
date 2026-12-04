@@ -1,7 +1,7 @@
-import "../styles/client.css";
+// import "../styles/client.css";
 import PublicLayout from "../../public/layouts/PublicLayout";
 import { Container, Row, Col, Card } from "react-bootstrap";
-import { NavLink } from "react-router-dom";
+import { NavLink } from "react-router";
 export default function ClientLayout({ children }) {
   return (
     <PublicLayout>

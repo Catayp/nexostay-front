@@ -1,6 +1,6 @@
 import ClientLayout from "../layouts/ClientLayout";
-import StaticForm from "../../../common/components/StaticForm";
-import PageHeader from "../../../common/components/PageHeader";
+import StaticForm from "../../common/components/StaticForm";
+import PageHeader from "../../common/components/PageHeader";
 export default function ProfilePage() {
   return (
     <ClientLayout>

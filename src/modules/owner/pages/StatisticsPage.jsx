@@ -1,7 +1,2 @@
-import ModulePage from "../../common/components/ModulePage"
-
-const StatisticsPage = () => (
-  <ModulePage module="Propietario" title="Estadísticas" />
-)
-
-export default StatisticsPage
+import '../styles/StatisticsPage.css';
+import {Row,Col,Card} from 'react-bootstrap';import OwnerLayout from '../layouts/OwnerLayout';import PageHeader from '../../common/components/PageHeader';import BarChart from '../../common/components/BarChart';export default function StatisticsPage(){return <OwnerLayout><PageHeader title='Estadísticas y Rendimiento' subtitle='Analiza la ocupación y los resultados de tus hoteles.'/><Row className='g-4'><Col lg={7}><BarChart title='Tasa de ocupación mensual'/></Col><Col lg={5}><Card className='p-4 h-100'><h5>Ocupación promedio</h5><div className='display-3 text-primary fw-bold text-center py-5'>84%</div><p className='text-center text-muted'>Durante los últimos 30 días</p></Card></Col><Col lg={6}><BarChart title='Ingresos por alojamiento'/></Col><Col lg={6}><Card className='p-4'><h5>Resumen de desempeño</h5>{['Grand Marina Resort','Alpine Vista Lodge','The Heights Boutique'].map((x,i)=><div className='my-3' key={x}><div className='d-flex justify-content-between'><span>{x}</span><strong>{[91,78,85][i]}%</strong></div><div className='progress'><div className='progress-bar bg-success' style={{width:[91,78,85][i]+'%'}}/></div></div>)}</Card></Col></Row></OwnerLayout>}

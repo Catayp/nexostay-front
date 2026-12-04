@@ -1,0 +1,2 @@
+/* Personalizaciones exclusivas del módulo client. */
+.sh-app .sh-client-accent { color: var(--sh-teal); }

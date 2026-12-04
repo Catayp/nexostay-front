@@ -1,7 +1,2 @@
-import ModulePage from "../../common/components/ModulePage"
-
-const AvailabilityPage = () => (
-  <ModulePage module="Propietario" title="Disponibilidad" />
-)
-
-export default AvailabilityPage
+import '../styles/AvailabilityPage.css';
+import {Row,Col,Card,Form,Button,Table} from 'react-bootstrap';import OwnerLayout from '../layouts/OwnerLayout';import PageHeader from '../../common/components/PageHeader';export default function AvailabilityPage(){return <OwnerLayout><PageHeader title='Bloqueo de Disponibilidad' subtitle='Controla cuándo están disponibles tus habitaciones.'/><Row className='g-4'><Col lg={7}><Card className='p-4'><h5>Bloquear fechas</h5><Row className='g-3 mt-2'>{['Seleccionar alojamiento','Habitación','Fecha de inicio','Fecha de fin','Motivo del bloqueo'].map((x,i)=><Col md={i===4?12:6} key={x}><Form.Label>{x}</Form.Label><Form.Control placeholder={x} readOnly/></Col>)}</Row><Button className='mt-4'>Bloquear disponibilidad</Button></Card></Col><Col lg={5}><Card className='p-4'><h5>Habitaciones bloqueadas</h5><Table className='sh-table'><tbody>{['Suite Imperial','Deluxe Ocean View','Habitación Estándar'].map(x=><tr key={x}><td>{x}</td><td className='text-danger'>Bloqueada</td></tr>)}</tbody></Table></Card></Col></Row></OwnerLayout>}

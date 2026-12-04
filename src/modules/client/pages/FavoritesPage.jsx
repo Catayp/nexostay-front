@@ -1,9 +1,9 @@
 import { Row, Col } from "react-bootstrap";
 import ClientLayout from "../layouts/ClientLayout";
-import PageHeader from "../../../common/components/PageHeader";
-import HotelCard from "../../../common/components/HotelCard";
-import { hotels } from "../../../common/data/mockData";
-import hotel from "../../../../assets/hotel.jpeg";
+import PageHeader from "../../common/components/PageHeader";
+import HotelCard from "../../common/components/HotelCard";
+import {hotels} from "../../../data/hotels";
+import hotel from "../../../assets/images/hotel.jpeg";
 export default function FavoritesPage() {
   return (
     <ClientLayout>
