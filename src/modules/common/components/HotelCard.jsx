@@ -1,4 +1,5 @@
 import { Card, Badge, Button } from "react-bootstrap";
+import { Link } from "react-router";
 export default function HotelCard({
   name = "Grand Marina Resort & Spa",
   location = "Cancún, México",
@@ -36,9 +37,11 @@ export default function HotelCard({
             <small className="text-muted"> / noche</small>
           </div>
           {showAction && (
-            <Button className="sh-card-action" size="sm">
-              Ver hotel
-            </Button>
+            <Link to={`/hotel/${name}`} className="text-decoration-none">
+              <Button className="sh-card-action" size="sm">
+                Ver hotel
+              </Button>
+            </Link>
           )}
         </div>
       </Card.Body>

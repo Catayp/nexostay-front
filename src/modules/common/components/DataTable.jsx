@@ -1,6 +1,7 @@
 import { Card, Table, Form } from "react-bootstrap";
+import { Link } from "react-router";
 import StatusBadge from "./StatusBadge";
-export default function DataTable({ title, columns, rows }) {
+export default function DataTable({ title, columns, rows, getDetailLink }) {
   return (
     <Card>
       <Card.Header className="d-flex justify-content-between align-items-center">
@@ -36,7 +37,13 @@ export default function DataTable({ title, columns, rows }) {
                     )}
                   </td>
                 ))}
-                <td className="text-primary">Ver detalles ···</td>
+                <td className="text-primary">
+                  {getDetailLink ? (
+                    <Link to={getDetailLink(row, i)}>Ver detalles</Link>
+                  ) : (
+                    "Ver detalles ···"
+                  )}
+                </td>
               </tr>
             ))}
           </tbody>

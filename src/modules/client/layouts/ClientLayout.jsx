@@ -1,4 +1,4 @@
-// import "../styles/client.css";
+import "../styles/client.css";
 import PublicLayout from "../../public/layouts/PublicLayout";
 import { Container, Row, Col, Card } from "react-bootstrap";
 import { NavLink } from "react-router";
@@ -30,12 +30,18 @@ export default function ClientLayout({ children }) {
                   ["/cliente/reservas", "Mis reservas"],
                   ["/cliente/favoritos", "Favoritos"],
                   ["/cliente/perfil", "Métodos de pago"],
+                  ["/cliente/solicitar-propietario", "Ser propietario"],
                 ].map(([url, text], i) => (
                   <NavLink end={i === 0} to={url} key={i}>
                     {text}
                   </NavLink>
                 ))}
               </div>
+            </Card>
+            <Card className="sh-client-account-card">
+              <small>TU CUENTA ACTUAL</small>
+              <strong>Cliente</strong>
+              <p>Solicita acceso al perfil de propietario de un hotel.</p>
             </Card>
           </Col>
           <Col lg={9}>{children}</Col>

@@ -1,0 +1,109 @@
+.sh-confirmation-page {
+  display: grid;
+  min-height: 440px;
+  max-width: 900px;
+  place-items: center;
+  padding-top: 38px;
+  padding-bottom: 38px;
+}
+
+.sh-confirmation-card {
+  width: min(100%, 560px);
+  padding: 30px;
+  border-color: #e8ebef !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px #1118270d !important;
+  text-align: center;
+}
+
+.sh-confirmation-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 14px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e3f4ea;
+  color: var(--sh-teal);
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.sh-confirmation-card h1 {
+  margin: 0;
+  color: #111827;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sh-confirmation-subtitle {
+  margin: 6px 0 20px;
+  color: var(--sh-muted);
+  font-size: 12px;
+}
+
+.sh-confirmation-details {
+  display: grid;
+  gap: 0;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  color: var(--sh-muted);
+  font-size: 11px;
+  text-align: left;
+}
+
+.sh-confirmation-details .row {
+  align-items: start;
+  padding: 7px 0;
+}
+
+.sh-confirmation-details .row > div:last-child {
+  color: #111827;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.sh-confirmation-details .sh-confirmation-code {
+  color: var(--sh-teal) !important;
+}
+
+.sh-confirmation-details .sh-confirmation-paid {
+  margin-top: 5px;
+  padding-top: 12px;
+  border-top: 1px solid #e1e5eb;
+  color: #111827;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sh-confirmation-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.sh-confirmation-actions .btn {
+  flex: 1;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+@media (max-width: 575.98px) {
+  .sh-confirmation-page {
+    min-height: 380px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .sh-confirmation-card {
+    padding: 22px 18px;
+  }
+
+  .sh-confirmation-actions {
+    flex-direction: column;
+  }
+}

@@ -25,7 +25,9 @@ export default function LoginPage() {
           ¿Olvidaste tu contraseña?
         </Link>
       </div>
-      <Button className="w-100 py-2">Iniciar sesión</Button>
+      <Link to="/cliente/perfil" className="small text-primary">
+        <Button className="w-100 py-2">Iniciar sesión</Button>
+      </Link>
       <p className="text-center small mt-3 text-muted">
         ¿No tienes cuenta?{" "}
         <Link to="/registro" className="text-primary">

@@ -4,6 +4,7 @@ import ClientLayout from "../layouts/ClientLayout";
 import PageHeader from "../../common/components/PageHeader";
 import StatusBadge from "../../common/components/StatusBadge";
 import { bookings } from "../../../data/mockData";
+import { Link } from "react-router";
 export default function BookingsPage() {
   return (
     <ClientLayout>
@@ -43,9 +44,11 @@ export default function BookingsPage() {
                   <StatusBadge value={r[6]} />
                 </td>
                 <td>
-                  <Button variant="outline-primary" size="sm">
-                    Ver detalle
-                  </Button>
+                  <Link to={`/cliente/reservas/${i}`} className="text-decoration-none">
+                    <Button variant="outline-primary" size="sm">
+                      Ver detalle
+                    </Button>
+                  </Link>
                 </td>
               </tr>
             ))}

@@ -5,6 +5,7 @@ import SearchBar from "../components/SearchBar";
 // import HotelCard from "../../common/components/HotelCard";
 import { hotels } from "../../../data/hotels";
 import hotel from "../../../assets/images/hotel.jpeg";
+import { Link } from "react-router";
 export default function SearchPage() {
   return (
     <PublicLayout>
@@ -84,9 +85,11 @@ export default function SearchPage() {
                           <div className="mt-4 fw-bold fs-4">{h.price}</div>
                           <small className="text-muted">por noche</small>
                           <div>
-                            <Button size="sm" className="mt-2">
-                              Ver disponibilidad
-                            </Button>
+                            <Link to={`/hotel/${h.name}`} className="text-decoration-none">
+                              <Button size="sm" className="mt-2">
+                                Ver disponibilidad
+                              </Button>
+                            </Link>
                           </div>
                         </div>
                       </div>

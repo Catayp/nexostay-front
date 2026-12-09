@@ -1,6 +1,7 @@
 import { Container, Row, Col, Card, Button } from "react-bootstrap";
 import PublicLayout from "../layouts/PublicLayout";
 import hotel from "../../../assets/images/hotel.jpeg";
+import { Link } from "react-router";
 
 export default function HotelDetailPage() {
   return (
@@ -99,7 +100,13 @@ export default function HotelDetailPage() {
                 $189 <small className="text-muted fs-6">/ noche</small>
               </h3>
               <p className="text-muted">Impuestos incluidos</p>
-              <Button className="w-100">Consultar disponibilidad</Button>
+              <Button
+                as={Link}
+                to="/cliente/hoteles/grand-marina-resort-spa/reservar"
+                className="w-100"
+              >
+                Consultar disponibilidad
+              </Button>
             </Card>
             <div className="sh-map mt-4">⌖ Ubicación del hotel</div>
           </Col>

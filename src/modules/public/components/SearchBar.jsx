@@ -1,4 +1,5 @@
 import { Row, Col, Form, Button } from "react-bootstrap";
+import { Link } from "react-router";
 export default function SearchBar() {
   return (
     <div className="sh-search">
@@ -15,8 +16,11 @@ export default function SearchBar() {
           <Form.Label>♧ Huéspedes</Form.Label>
           <Form.Control value="2 adultos · 1 habitación" readOnly />
         </Col>
+
         <Col xs={2}>
-          <Button className="w-100 py-2">⌕ Buscar</Button>
+          <Link to="/hoteles" className="text-decoration-none">
+            <Button className="w-100 py-2">⌕ Buscar</Button>
+          </Link>
         </Col>
       </Row>
     </div>
