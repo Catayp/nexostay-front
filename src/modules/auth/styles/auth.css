@@ -1,2 +1,42 @@
 /* Personalizaciones exclusivas del módulo auth. */
 .sh-app .sh-auth-accent { color: var(--sh-teal); }
+
+.sh-auth.sh-auth-register .card {
+  width: min(100%, 560px);
+}
+
+.sh-register-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 14px;
+  row-gap: 8px;
+}
+
+.sh-register-grid .form-label {
+  margin-bottom: 4px;
+}
+
+.sh-register-terms {
+  margin-top: 10px;
+  color: var(--sh-muted);
+  font-size: 12px;
+}
+
+.sh-register-terms .form-check-input {
+  border-color: var(--sh-teal);
+}
+
+.sh-register-terms .form-check-input:checked {
+  background-color: var(--sh-teal);
+  border-color: var(--sh-teal);
+}
+
+.sh-register-terms a {
+  color: inherit;
+}
+
+@media (max-width: 575px) {
+  .sh-register-grid {
+    grid-template-columns: 1fr;
+  }
+}
